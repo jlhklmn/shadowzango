@@ -59,23 +59,32 @@ body, html {
 }
 
 #container > h2 {
-    color: #9500ff;
+    color: #d9d9d9;
     font-size: 22px;
     margin-top: 32px;
     text-align: center;
 }
 
+#container > h3 {
+    color: #d9d9d9;
+    font-size: 18px;
+    text-align: center;
+}
+
 #container > #buttons {
-    width: 15vw;
+    width: 30vw;
+    min-width: 320px;
     margin-top: 12px;
+    flex-wrap: wrap;
     display: flex;
     justify-content: center;
     gap: 12px;
 }
 
 #container > #buttons > a {
-    padding: 4px 42px;
-    border-radius: 8px;
+    display: inline-block;
+    padding: 4px 36px;
+    border-radius: 999px;
     font-size: 18px;
     text-align: center;
     background-color: #00000098;
