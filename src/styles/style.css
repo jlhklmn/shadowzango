@@ -28,7 +28,7 @@ body, html {
     opacity: 40%;
     background-size: cover;
     background-position: center;
-    background-image: url(/src/images/eyes.jpg);
+    background-image: url(/src/images/tree.jpg);
 }
 
 #container {
@@ -59,7 +59,7 @@ body, html {
 }
 
 #container > h2 {
-    color: #d9d9d9;
+    color: #9500ff;
     font-size: 22px;
     margin-top: 32px;
     text-align: center;
