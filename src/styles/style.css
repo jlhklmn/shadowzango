@@ -28,7 +28,7 @@ body, html {
     opacity: 40%;
     background-size: cover;
     background-position: center;
-    background-image: url(/src/images/backdrop.png);
+    background-image: url(/src/images/eyes.jpg);
 }
 
 #container {
