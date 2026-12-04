@@ -13,6 +13,9 @@ body, html {
     background-color: #090909;
 }
 
+#shadowzango {
+    font-size: 24;
+}
 #backdrop {
     background-image: radial-gradient(#484848 1px, transparent 1px);
     background-size: 60px 60px;
