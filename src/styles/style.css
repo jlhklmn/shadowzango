@@ -14,7 +14,8 @@ body, html {
 }
 
 #shadowzango {
-    font-size: 50;
+    font-size: 32px;
+    margin-top: 2px;
 }
 #backdrop {
     background-image: radial-gradient(#484848 1px, transparent 1px);
