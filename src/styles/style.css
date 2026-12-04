@@ -33,9 +33,18 @@ body, html {
 
 #container {
     position: fixed;
-    left: 20%;
-    top: 20%;
+    left: 50%;
+    top: 50%;
     width: 90vw;
+    padding: 160px 0;
+    transform: translate(-50%, -50%);
+}
+
+#container2 {
+    position: fixed;
+    left: 80%;
+    top: 10%;
+    width: 120vw;
     padding: 160px 0;
     transform: translate(-50%, -50%);
 }
