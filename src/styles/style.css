@@ -31,15 +31,6 @@ body, html {
     background-image: url(/src/images/tree.jpg);
 }
 
-#containericon {
-    position: fixed;
-    left: 20%;
-    top: 30%;
-    width: 90vw;
-    padding: 160px 0;
-    transform: translate(-50%, -50%);
-}
-
 #container {
     position: fixed;
     left: 50%;
@@ -53,7 +44,7 @@ body, html {
     margin: 0 auto;
 }
 
-#containericon > #icon {
+#container > #icon {
     aspect-ratio: 1;
     width: 220px;
     border-radius: 8px;
