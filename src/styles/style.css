@@ -33,7 +33,7 @@ body, html {
 
 #container {
     position: fixed;
-    left: 50%;
+    left: 20%;
     top: 50%;
     width: 90vw;
     padding: 160px 0;
