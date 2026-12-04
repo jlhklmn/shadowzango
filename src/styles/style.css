@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Sniglet:wght@400;800&display=swap');
 
+
+
 * {
     font-family: "Sniglet";
     font-weight: 300;
@@ -13,10 +15,7 @@ body, html {
     background-color: #090909;
 }
 
-#shadowzango {
-    font-size: 32px;
-    margin-top: 2px;
-}
+
 #backdrop {
     background-image: radial-gradient(#484848 1px, transparent 1px);
     background-size: 60px 60px;
@@ -62,11 +61,17 @@ body, html {
     text-align: center;
 }
 
+
 #container > h2 {
     color: #d9d9d9;
     font-size: 22px;
     margin-top: 32px;
     text-align: center;
+}
+
+#container > h2#shadowzango {
+    font-size: 32px;
+    margin-top: 0px;
 }
 
 #container > h3 {
